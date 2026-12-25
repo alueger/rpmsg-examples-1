@@ -78,7 +78,7 @@
 							<tool commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} " id="sharc.toolchain.loader.353122316" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
 								<option id="loader.option.proc.467083014" name="-proc" superClass="loader.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
 								<option id="loader.option.sirevision.327048337" name="-si-revision" superClass="loader.option.sirevision" useByScannerDiscovery="false" value=" 0.0" valueType="string"/>
-								<option id="sharc.loader.option.kernelfile.1127554454" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" useByScannerDiscovery="false" value="C:\Analog Devices\CrossCore Embedded Studio 2.11.0\SHARC\ldr\_spi.dxe" valueType="string"/>
+								<option id="sharc.loader.option.kernelfile.1127554454" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" useByScannerDiscovery="false" value="C:\analog\cces\3.1.0\SHARC\ldr\_spi.dxe" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.loader.option.additionaloptions.25680284" name="Additional options:" superClass="sharc.loader.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="-MaxBlockSize 2048"/>
 								</option>
@@ -194,7 +194,7 @@
 							<tool commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} " id="sharc.toolchain.loader.1061896811" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
 								<option id="loader.option.proc.1815123231" name="-proc" superClass="loader.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
 								<option id="loader.option.sirevision.1212842084" name="-si-revision" superClass="loader.option.sirevision" useByScannerDiscovery="false" value=" 0.0" valueType="string"/>
-								<option id="sharc.loader.option.kernelfile.555765116" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" useByScannerDiscovery="false" value="C:\Analog Devices\CrossCore Embedded Studio 2.11.0\SHARC\ldr\_spi.dxe" valueType="string"/>
+								<option id="sharc.loader.option.kernelfile.555765116" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" useByScannerDiscovery="false" value="C:\analog\cces\3.1.0\SHARC\ldr\_spi.dxe" valueType="string"/>
 								<option id="sharc.loader.option.executable.set2.2063091795" name="Executable" superClass="sharc.loader.option.executable.set2" useByScannerDiscovery="false" value="" valueType="string"/>
 								<option id="sharc.loader.option.executable.set3.1712285562" name="Executable" superClass="sharc.loader.option.executable.set3" useByScannerDiscovery="false" value="${OutDir}/${ProjName}.dxe" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.loader.option.additionaloptions.265660931" name="Additional options:" superClass="sharc.loader.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">

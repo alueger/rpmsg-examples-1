@@ -1,8 +1,8 @@
 /*
-** ADSP-SC598 user heap source file generated on Nov 22, 2021 at 16:06:49.
+** ADSP-SC598 user heap source file generated on Dec 21, 2026 at 10:07:44.
 */
 /*
-** Copyright (C) 2000-2021 Analog Devices Inc., All Rights Reserved.
+** Copyright (C) 2000-2026 Analog Devices Inc., All Rights Reserved.
 **
 ** This file is generated automatically based upon the options selected
 ** in the System Configuration utility. Changes to the Heap configuration
@@ -15,7 +15,7 @@
 ** placed within these sections are preserved when this file is re-generated.
 **
 ** Product      : CrossCore Embedded Studio
-** Tool Version : 6.2.3.0
+** Tool Version : 6.4.0.0
 */
 
 #ifdef _MISRA_RULES

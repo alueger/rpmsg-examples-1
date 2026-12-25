@@ -1,8 +1,8 @@
 /*
-** ADSP-SC598 app_IVT.s generated on Nov 22, 2021 at 16:06:49
+** ADSP-SC598 app_IVT.s generated on Dec 21, 2026 at 10:07:44
 */
 /*
-** Copyright (C) 2000-2021 Analog Devices Inc., All Rights Reserved.
+** Copyright (C) 2000-2026 Analog Devices Inc., All Rights Reserved.
 **
 ** This file is generated automatically based upon the options selected
 ** in the System Configuration utility. Changes to the Startup Code configuration
