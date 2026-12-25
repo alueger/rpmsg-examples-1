@@ -1,5 +1,5 @@
 /*
-** ADSP-SC598 user heap source file generated on Jan 08, 2026 at 11:28:47.
+** ADSP-SC589 user heap source file generated on Jan 08, 2026 at 11:28:47.
 */
 /*
 ** Copyright (C) 2000-2023 Analog Devices Inc., All Rights Reserved.

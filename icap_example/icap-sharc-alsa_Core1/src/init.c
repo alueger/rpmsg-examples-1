@@ -14,7 +14,7 @@
 #include <services/pwr/adi_pwr.h>
 
 /* ADI processor includes */
-#include <sruSC598.h>
+#include <sruSC589.h>
 #include <umm_malloc_heaps.h>
 
 /* Simple driver includes */

@@ -1,5 +1,5 @@
 /*
-** ADSP-SC598 core 2 linker description file generated on Jan 08, 2026 at 11:28:47.
+** ADSP-SC589 core 2 linker description file generated on Jan 08, 2026 at 11:28:47.
 */
 /*
 ** Copyright (C) 2000-2023 Analog Devices Inc., All Rights Reserved.
@@ -18,7 +18,7 @@
 ** Tool Version : 6.3.0.3
 */
 
-ARCHITECTURE(ADSP-SC598)
+ARCHITECTURE(ADSP-SC589)
 
 /*
 ** Define a linked library list. Libraries from the command line are included
@@ -203,7 +203,7 @@ MEMORY
 
 } /* MEMORY */
 
-PROCESSOR SC598_CORE_2
+PROCESSOR SC589_CORE_2
 {
    LINK_AGAINST( $COMMAND_LINE_LINK_AGAINST )
    OUTPUT($COMMAND_LINE_OUTPUT_FILE)
@@ -1344,5 +1344,5 @@ PROCESSOR SC598_CORE_2
       /*$VDSG<insert-new-sections-at-the-end>                   */
 
    } /* SECTIONS */
-} /* SC598_CORE_2 */
+} /* SC589_CORE_2 */
 

@@ -24,7 +24,7 @@
 							<builder buildPath="${workspace_loc:/icap-sharc-alsa_Core1}/Debug" id="sharc.toolchain.builder.959332890" keepEnvironmentInBuildfile="false" name="CrossCore SHARC Builder" superClass="sharc.toolchain.builder"/>
 							<tool id="sharc.toolchain.assembler.262082167" name="CrossCore SHARC Assembler" superClass="sharc.toolchain.assembler">
 								<option id="assembler.option.debugcode.512978197" name="Generate debug information (-g)" superClass="assembler.option.debugcode" useByScannerDiscovery="false"/>
-								<option id="assembler.option.proc.215562859" name="-proc" superClass="assembler.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
+								<option id="assembler.option.proc.215562859" name="-proc" superClass="assembler.option.proc" useByScannerDiscovery="false" value=" ADSP-SC589" valueType="string"/>
 								<option id="assembler.option.sirevision.2083833434" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.preprocessdefs.694161466" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -38,7 +38,7 @@
 							<tool id="sharc.toolchain.compiler.524687472" name="CrossCore SHARC C/C++ Compiler" superClass="sharc.toolchain.compiler">
 								<option id="compiler.option.optimization.1521161165" name="Enable optimization (-O)" superClass="compiler.option.optimization" useByScannerDiscovery="false"/>
 								<option id="compiler.option.debugcode.1404947457" name="Generate debug information (-g)" superClass="compiler.option.debugcode" useByScannerDiscovery="false"/>
-								<option id="compiler.option.proc.1613516586" name="-proc" superClass="compiler.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
+								<option id="compiler.option.proc.1613516586" name="-proc" superClass="compiler.option.proc" useByScannerDiscovery="false" value=" ADSP-SC589" valueType="string"/>
 								<option id="compiler.option.sirevision.1657402032" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.preprocessdefs.1990624701" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -64,7 +64,7 @@
 								<option id="linker.option.individmap.1494583665" name="Individually map functions and data items (-ip)" superClass="linker.option.individmap" useByScannerDiscovery="false" value="false" valueType="boolean"/>
 								<option id="linker.option.eliminateunused.960827760" name="Eliminate unused objects (-e)" superClass="linker.option.eliminateunused" useByScannerDiscovery="false"/>
 								<option id="linker.option.usedbglib.1846665377" name="Use Debug System libraries (-add-debug-libpaths)" superClass="linker.option.usedbglib" useByScannerDiscovery="false"/>
-								<option id="linker.option.proc.1300247249" name="-proc" superClass="linker.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
+								<option id="linker.option.proc.1300247249" name="-proc" superClass="linker.option.proc" useByScannerDiscovery="false" value=" ADSP-SC589" valueType="string"/>
 								<option id="linker.option.sirevision.273593266" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.preprocessdefs.480751313" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -79,11 +79,11 @@
 								<inputType id="linker.doj.input.1241782417" name="Object Files" superClass="linker.doj.input"/>
 							</tool>
 							<tool id="sharc.toolchain.archiver.1334312173" name="CrossCore SHARC Archiver" superClass="sharc.toolchain.archiver">
-								<option id="archiver.option.proc.22307019" name="-proc" superClass="archiver.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="archiver.option.proc.22307019" name="-proc" superClass="archiver.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="archiver.option.sirevision.2004902486" name="-si-revision" superClass="archiver.option.sirevision" value=" any" valueType="string"/>
 							</tool>
 							<tool commandLinePattern="${COMMAND} ${FLAGS} ${OUTPUT_FLAG} ${OUTPUT_PREFIX}${OUTPUT} " id="sharc.toolchain.loader.338130816" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
-								<option id="loader.option.proc.299648400" name="-proc" superClass="loader.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
+								<option id="loader.option.proc.299648400" name="-proc" superClass="loader.option.proc" useByScannerDiscovery="false" value=" ADSP-SC589" valueType="string"/>
 								<option id="loader.option.sirevision.1188388143" name="-si-revision" superClass="loader.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
 								<option id="sharc.loader.option.enumerated.bootmode.1271422099" name="Boot mode (-b)" superClass="sharc.loader.option.enumerated.bootmode" useByScannerDiscovery="false" value="sharc.loader.option.boot.enumerated.spimaster" valueType="enumerated"/>
 								<option id="sharc.loader.option.kernelfile.875000754" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" useByScannerDiscovery="false" value="C:\Analog Devices\CrossCore Embedded Studio 2.11.0\SHARC\ldr\_spi.dxe" valueType="string"/>
@@ -98,7 +98,7 @@
 								</option>
 							</tool>
 							<tool id="sharc.toolchain.deviceprogrammer.1391250368" name="CrossCore SHARC Device Programmer" superClass="sharc.toolchain.deviceprogrammer">
-								<option id="deviceprogrammer.option.proc.1210838562" name="-proc" superClass="deviceprogrammer.option.proc" useByScannerDiscovery="false" value=" ADSP-SC598" valueType="string"/>
+								<option id="deviceprogrammer.option.proc.1210838562" name="-proc" superClass="deviceprogrammer.option.proc" useByScannerDiscovery="false" value=" ADSP-SC589" valueType="string"/>
 								<option id="deviceprogrammer.option.enumerated.fileformat.685970639" name="File format" superClass="deviceprogrammer.option.enumerated.fileformat" useByScannerDiscovery="false" value="deviceprogrammer.option.format.enumerated.binary" valueType="enumerated"/>
 							</tool>
 						</toolChain>
@@ -150,7 +150,7 @@
 							<builder buildPath="${workspace_loc:/icap-sharc-alsa_Core1}/Release" id="sharc.toolchain.builder.441237907" keepEnvironmentInBuildfile="false" name="CrossCore SHARC Builder" superClass="sharc.toolchain.builder"/>
 							<tool id="sharc.toolchain.assembler.1765590704" name="CrossCore SHARC Assembler" superClass="sharc.toolchain.assembler">
 								<option id="assembler.option.debugcode.1444751399" name="Generate debug information (-g)" superClass="assembler.option.debugcode" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option id="assembler.option.proc.106374866" name="-proc" superClass="assembler.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="assembler.option.proc.106374866" name="-proc" superClass="assembler.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="assembler.option.sirevision.1657155121" name="-si-revision" superClass="assembler.option.sirevision" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.preprocessdefs.62099540" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -164,7 +164,7 @@
 							<tool id="sharc.toolchain.compiler.223291368" name="CrossCore SHARC C/C++ Compiler" superClass="sharc.toolchain.compiler">
 								<option id="compiler.option.optimization.30683212" name="Enable optimization (-O)" superClass="compiler.option.optimization" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="compiler.option.debugcode.1919368900" name="Generate debug information (-g)" superClass="compiler.option.debugcode" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option id="compiler.option.proc.1568597386" name="-proc" superClass="compiler.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="compiler.option.proc.1568597386" name="-proc" superClass="compiler.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="compiler.option.sirevision.1411602006" name="-si-revision" superClass="compiler.option.sirevision" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.preprocessdefs.1184854881" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -189,7 +189,7 @@
 								<option defaultValue="true" id="linker.option.individmap.1735658512" name="Individually map functions and data items (-ip)" superClass="linker.option.individmap" valueType="boolean"/>
 								<option id="linker.option.eliminateunused.1910633896" name="Eliminate unused objects (-e)" superClass="linker.option.eliminateunused" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="linker.option.usedbglib.1369278357" name="Use Debug System libraries (-add-debug-libpaths)" superClass="linker.option.usedbglib" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option id="linker.option.proc.1782209947" name="-proc" superClass="linker.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="linker.option.proc.1782209947" name="-proc" superClass="linker.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="linker.option.sirevision.301387215" name="-si-revision" superClass="linker.option.sirevision" value=" any" valueType="string"/>
 								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.preprocessdefs.1698280644" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE1"/>
@@ -204,16 +204,16 @@
 								<inputType id="linker.doj.input.363782206" name="Object Files" superClass="linker.doj.input"/>
 							</tool>
 							<tool id="sharc.toolchain.archiver.1583897203" name="CrossCore SHARC Archiver" superClass="sharc.toolchain.archiver">
-								<option id="archiver.option.proc.473674034" name="-proc" superClass="archiver.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="archiver.option.proc.473674034" name="-proc" superClass="archiver.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="archiver.option.sirevision.1424428908" name="-si-revision" superClass="archiver.option.sirevision" value=" any" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.loader.1520429253" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
-								<option id="loader.option.proc.15687646" name="-proc" superClass="loader.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="loader.option.proc.15687646" name="-proc" superClass="loader.option.proc" value=" ADSP-SC589" valueType="string"/>
 								<option id="loader.option.sirevision.323872517" name="-si-revision" superClass="loader.option.sirevision" value=" any" valueType="string"/>
 								<option id="sharc.loader.option.kernelfile.7131004" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.11.0\SHARC\ldr\_prom.dxe" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.deviceprogrammer.475208675" name="CrossCore SHARC Device Programmer" superClass="sharc.toolchain.deviceprogrammer">
-								<option id="deviceprogrammer.option.proc.2147419696" name="-proc" superClass="deviceprogrammer.option.proc" value=" ADSP-SC598" valueType="string"/>
+								<option id="deviceprogrammer.option.proc.2147419696" name="-proc" superClass="deviceprogrammer.option.proc" value=" ADSP-SC589" valueType="string"/>
 							</tool>
 						</toolChain>
 					</folderInfo>

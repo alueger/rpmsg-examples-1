@@ -4,10 +4,10 @@ This example implements ICAP device on SHARC0, which communicate over rpmsg "sha
 SHARC0 initializes and handles audio devices over i2c2 and i2s4, linux must have busses disabled.
 
 ### Supported Processor:
-  * ADSP-SC598
+  * ADSP-SC589 (retargeted from ADSP-SC598; see `SC598_CCES_build_steps.md` for prerequisites)
 
 ### Tested with:
-  * ADSP-SC598-SOM + CRR-EZKIT
+  * ADSP-SC598-SOM + CRR-EZKIT (original example hardware; the SC589 retarget has not yet been hardware-validated)
 
 ### Build
 

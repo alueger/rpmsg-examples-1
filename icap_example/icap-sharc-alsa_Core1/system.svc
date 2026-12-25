@@ -44,7 +44,7 @@ It provides information needed to link your code. It can be used to configure me
 					<propertygroup name="mandatory">
 						<property name="si_revision" value="any"/>
 						<property name="ivt_output" value="app_IVT.s"/>
-						<property name="processor" value="ADSP-SC598"/>
+						<property name="processor" value="ADSP-SC589"/>
 						<property name="product_name" value="CrossCore(R) Embedded Studio"/>
 						<property name="crt_doj" value="app_startup.doj"/>
 						<property name="crt_output" value="app_startup.s"/>

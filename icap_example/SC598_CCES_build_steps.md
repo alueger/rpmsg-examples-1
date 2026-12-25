@@ -2,6 +2,14 @@
 
 Guidelines for workspace setup, project import, code build process, and LDR file generation using CCES 3.0.3.
 
+> **Note (SC589 retarget):** Both CCES projects are configured for **ADSP-SC589**
+> (`-proc " ADSP-SC589"`, `system.svc` processor property, `ARCHITECTURE(ADSP-SC589)`
+> in `app.ldf`). The shipped `sru_config.c`, LDF memory map, and board-specific code
+> (GPIO/SRU/TWI pin tables in `icap-sharc-alsa_Core1/src/init.c`) still originate from
+> the ADSP-SC598 SOM reference design. On first open, run **CCES System Configuration**
+> for the SC589 target so the SRU signal map, LDF, startup/IVT/heaptab files and board
+> config are regenerated correctly, then adapt the board pin tables to your SC589 carrier.
+
 ---
 
 ## 0. Apply Required Linux Kernel Patch
