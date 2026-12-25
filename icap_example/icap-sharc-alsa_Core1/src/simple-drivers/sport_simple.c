@@ -26,6 +26,7 @@
 #include <sys/cache.h>
 #endif
 #include <sys/adi_core.h>
+#include <sys/addr_t.h>
 
 #include <stdint.h>
 #include <stdio.h>
